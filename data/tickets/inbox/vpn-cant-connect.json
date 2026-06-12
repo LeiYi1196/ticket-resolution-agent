@@ -1,0 +1,6 @@
+{
+  "subject": "Can't connect to VPN since this morning",
+  "body": "Hi, I've been trying to connect to GlobalProtect all morning and it keeps saying 'connection failed'. I changed my Windows password yesterday. I'm working from home and my internet is fine, I can browse normally. Can you help? I have a customer call at 2pm I need the VPN for.",
+  "sender": "marco.devries@example.com",
+  "channel": "email"
+}

@@ -1,0 +1,22 @@
+# 仅当 VECTOR_BACKEND=pgvector 时需要。默认 memory 后端无需 Docker。
+# 用法：
+#   docker-compose up -d
+#   export VECTOR_BACKEND=pgvector
+#   export DATABASE_URL=postgresql://ticket:ticket@localhost:5432/ticket
+#   python -m ticket_agent.kb.ingest
+
+services:
+  pgvector:
+    image: pgvector/pgvector:pg16
+    container_name: ticket-pgvector
+    environment:
+      POSTGRES_USER: ticket
+      POSTGRES_PASSWORD: ticket
+      POSTGRES_DB: ticket
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

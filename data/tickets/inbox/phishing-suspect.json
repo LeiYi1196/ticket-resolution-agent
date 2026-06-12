@@ -1,0 +1,6 @@
+{
+  "subject": "Weird email asking me to verify my password",
+  "body": "I got an email that looks like it's from IT asking me to click a link and 'verify my mailbox password or it will be deleted in 24 hours'. The link goes to some site that isn't our normal login. I didn't click it. Is this real? Should I do anything?",
+  "sender": "ahmed.khan@example.com",
+  "channel": "email"
+}

@@ -1,0 +1,53 @@
+# Ticket-to-Resolution Agent 配置（单一事实来源）。
+# 代码用 ticket_agent.config.load_settings() 读取；环境变量可覆盖模型与后端。
+
+llm:
+  # 默认模型；可被 CLASSIFY_MODEL / DRAFT_MODEL / JUDGE_MODEL 环境变量覆盖
+  model: claude-sonnet-4-6
+  max_tokens: 1024
+
+classification:
+  # 工单分类标签（LLM 必须从中择一）
+  categories:
+    - access_management      # 账号权限、加组、共享盘授权
+    - password_reset         # 改密 / 解锁 / MFA 重置
+    - hardware               # 笔记本、外设、坞站、显示器故障
+    - software_install       # 软件安装 / 授权 / 版本升级
+    - network_vpn            # 网络、WiFi、VPN 连接问题
+    - email                  # 邮件收发、分发组、签名、配额
+    - account_security       # 疑似钓鱼、异常登录、账号被锁
+    - billing                # 软件订阅 / 许可证计费
+    - other                  # 不属于以上
+  # 优先级（P1 最高）
+  priorities:
+    - P1   # 业务中断 / 大面积影响 / 安全事件
+    - P2   # 单人无法工作 / 高影响
+    - P3   # 一般请求 / 有 workaround
+    - P4   # 低影响 / 信息咨询
+  # 处置建议
+  dispositions:
+    - auto_resolve    # KB 足以解决：生成回复并关单
+    - reassign        # 需要专门团队：转派
+    - escalate        # 需要人工 L2 / 安全介入
+  # 可转派的团队
+  teams:
+    - networking
+    - security
+    - hardware-support
+    - identity
+    - l2-support
+
+retrieval:
+  top_k: 4
+  chunk_tokens: 400      # 约略按词数近似（见 kb/chunk.py）
+  chunk_overlap: 60
+
+embedding:
+  provider: sentence-transformers
+  model: all-MiniLM-L6-v2
+  dim: 384
+
+vector_store:
+  # memory（默认）| pgvector；可被 VECTOR_BACKEND 环境变量覆盖
+  backend: memory
+  pg_table: kb_chunks

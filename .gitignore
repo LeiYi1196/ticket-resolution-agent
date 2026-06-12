@@ -1,0 +1,21 @@
+# 密钥与环境（绝不入库）
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 运行态：SQLite 工单库、向量库快照、日志（机器特定）
+*.db
+data/*.db
+data/vectorstore/
+*.log
+
+# 系统
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  "subject": "Can't send emails - mailbox full?",
+  "body": "Outlook is telling me my mailbox is full and I can't send any emails now. I get an error every time. I have a lot of old emails with big attachments. How do I fix this so I can send again?",
+  "sender": "nina.kowalski@example.com",
+  "channel": "email"
+}

@@ -1,0 +1,6 @@
+{
+  "subject": "URGENT: whole team can't reach VPN portal",
+  "body": "Nobody on my team (about 12 people) can connect to the VPN. GlobalProtect can't even reach vpn.corp.example.com - it times out for all of us. We're all completely blocked from internal systems and we have a release going out this afternoon. This started about 20 minutes ago.",
+  "sender": "daniel.meyer@example.com",
+  "channel": "email"
+}

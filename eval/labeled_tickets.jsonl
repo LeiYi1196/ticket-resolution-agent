@@ -1,0 +1,20 @@
+{"subject": "Can't connect to VPN", "body": "GlobalProtect keeps failing since I changed my password yesterday. Internet works fine.", "category": "network_vpn", "priority": "P2"}
+{"subject": "Whole team can't reach VPN portal", "body": "All 12 of us time out reaching vpn.corp.example.com. Started 20 min ago, release this afternoon blocked.", "category": "network_vpn", "priority": "P1"}
+{"subject": "Locked out of my account", "body": "Typed my password wrong too many times, now fully locked out of laptop and email. I have my Authenticator phone.", "category": "password_reset", "priority": "P2"}
+{"subject": "Forgot my password", "body": "I can't remember my password and need to reset it. How do I do self-service reset?", "category": "password_reset", "priority": "P3"}
+{"subject": "Lost my phone with Authenticator", "body": "I got a new phone and lost access to all my MFA methods. I can't sign in anywhere now.", "category": "password_reset", "priority": "P2"}
+{"subject": "Suspicious email asking to verify password", "body": "Email pretends to be IT, link goes to a fake login, says verify password in 24h. I didn't click.", "category": "account_security", "priority": "P2"}
+{"subject": "I clicked a phishing link and typed my password", "body": "I entered my credentials on a fake page from an email. I think my account is compromised.", "category": "account_security", "priority": "P1"}
+{"subject": "Unfamiliar sign-in alert from another country", "body": "Got an alert that my account signed in from a location that isn't me. I'm worried.", "category": "account_security", "priority": "P1"}
+{"subject": "Laptop won't turn on", "body": "Dead this morning, no lights, charger LED is on. Tried direct to wall, still nothing.", "category": "hardware", "priority": "P2"}
+{"subject": "Second monitor not detected", "body": "My dock only shows one external monitor, the second won't be detected. Want both working.", "category": "hardware", "priority": "P3"}
+{"subject": "My laptop battery is swelling", "body": "The bottom of my laptop is bulging and it gets very hot. Is this safe?", "category": "hardware", "priority": "P2"}
+{"subject": "Please install Adobe Acrobat Pro", "body": "Need Acrobat Pro to edit client PDFs. My manager approves the license cost.", "category": "software_install", "priority": "P3"}
+{"subject": "How do I install Slack", "body": "I need Slack on my work laptop. Is it in Company Portal or do I request it?", "category": "software_install", "priority": "P4"}
+{"subject": "Company Portal install keeps failing", "body": "Trying to install an approved app from Company Portal but it fails every time after restart.", "category": "software_install", "priority": "P3"}
+{"subject": "Mailbox full, can't send", "body": "Outlook says my mailbox is full and I can't send emails. Lots of old big attachments.", "category": "email", "priority": "P2"}
+{"subject": "Add me to the marketing distribution list", "body": "Please add me to the marketing-all@ distribution list so I get the updates.", "category": "email", "priority": "P4"}
+{"subject": "Not receiving emails from a client domain", "body": "A client's emails never arrive. Not in junk either. Maybe their domain is blocked?", "category": "email", "priority": "P3"}
+{"subject": "Need access to Finance shared drive", "body": "Just joined Finance, my manager said to ask IT for access to the Finance shared drive.", "category": "access_management", "priority": "P3"}
+{"subject": "Need access to Salesforce", "body": "My role now requires Salesforce. How do I get an account provisioned?", "category": "access_management", "priority": "P3"}
+{"subject": "Question about my software subscription charge", "body": "I see a Tableau license charge on my cost center but I'm not sure why. Can you explain the billing?", "category": "billing", "priority": "P4"}
